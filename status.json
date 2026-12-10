@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09 13:32:08",
+  "checked_at": "2026-12-10 04:32:01",
   "monitors": [
     {
       "name": "vpn-a-443",
@@ -11,11 +11,11 @@
     },
     {
       "name": "vpn-b-443",
-      "up": true
+      "up": false
     },
     {
       "name": "vpn-b-2053",
-      "up": true
+      "up": false
     }
   ]
 }
