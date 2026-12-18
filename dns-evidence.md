@@ -1,13 +1,13 @@
 # DNS filter evidence
 
-Checked at: 2026-12-17T17:29Z against `94.140.14.14`
+Checked at: 2026-12-18T03:30Z against `94.140.14.14`
 
 | Host | Role | Answer |
 |---|---|---|
 | `doubleclick.net` | block | `0.0.0.0 ` |
 | `google-analytics.com` | block | `0.0.0.0 ` |
 | `pagead2.googlesyndication.com` | block | `0.0.0.0 ` |
-| `google.com` | allow | `172.253.151.102` |
+| `google.com` | allow | `172.253.62.113` |
 | `cloudflare.com` | allow | `104.16.133.229` |
 
 Result: **OK** — публичный AdGuard DNS режет рекламные имена и пускает обычные.
