@@ -1,6 +1,6 @@
 # DNS filter evidence
 
-Checked at: 2026-12-18T17:12Z against `94.140.14.14`
+Checked at: 2026-12-19T03:26Z against `94.140.14.14`
 
 | Host | Role | Answer |
 |---|---|---|
